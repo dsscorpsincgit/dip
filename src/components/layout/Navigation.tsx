@@ -2,9 +2,7 @@ import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
-import homeLogo from "../../assets/logo.png";
-import foodLogo from "../../assets/logo.png";
-import gamingLogo from "../../assets/logo.png";
+import brandLogo from "../../assets/DipandDashnew.jpeg";
 
 
 const navLinks = [
@@ -16,18 +14,17 @@ const navLinks = [
 ];
 const logoConfig = {
   "/": {
-    logo: homeLogo,
+    logo: brandLogo,
     title: "",
     subtitle: "",
   },
   "/food": {
-    logo: foodLogo,
+    logo: brandLogo,
     title: "",
     subtitle: "",
- 
   },
   "/games": {
-    logo: gamingLogo,
+    logo: brandLogo,
     title: "",
     subtitle: "",
   },

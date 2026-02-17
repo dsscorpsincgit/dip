@@ -1,35 +1,33 @@
 
 import { Link, useLocation } from "react-router-dom";
 
-import homeLogo from "../../assets/home-logo.png";
-import foodLogo from "../../assets/food-logo.png";
-import gamingLogo from "../../assets/gaming-logo.png";
+import brandLogo from "../../assets/DipandDashnew.jpeg";
 
 const footerLogoConfig = {
   "/": {
-    logo: homeLogo,
-    title: "Kensei",
+    logo: brandLogo,
+    title: "Dip & Dash",
     subtitle: "Food & Beverages",
     description: `
-Kensei is a modern lifestyle destination combining premium food,next-gen gaming, and professional snooker.Designed for people who value quality experiences under one roof.
+Dip & Dash is a modern lifestyle destination combining premium food,next-gen gaming, and professional snooker.Designed for people who value quality experiences under one roof.
     `,
   },
 
   "/food": {
-    logo: foodLogo,
+    logo: brandLogo,
     title: "Dip & Dash",
-    subtitle: "By Kensei Group",
+    subtitle: "By Dip & Dash Group",
     description: `
-Dip & Dash is a contemporary food brand under the Kensei Group,focused on bold flavors, fresh ingredients, and elevated casual dining.Every plate is crafted for quality, taste, and consistency.
+Dip & Dash is a contemporary food brand under the Dip & Dash Group,focused on bold flavors, fresh ingredients, and elevated casual dining.Every plate is crafted for quality, taste, and consistency.
     `,
   },
 
   "/games": {
-    logo: gamingLogo,
-    title: "Kensei Gaming",
+    logo: brandLogo,
+    title: "Dip & Dash Gaming",
     subtitle: "Next-Gen Play",
     description: `
-Kensei Gaming delivers immersive PlayStation 5 experiences with premium setups, competitive environments, and social play.Built for gamers who demand performance and atmosphere.
+Dip & Dash Gaming delivers immersive PlayStation 5 experiences with premium setups, competitive environments, and social play.Built for gamers who demand performance and atmosphere.
     `,
   },
 };
@@ -107,7 +105,7 @@ export const Footer = () => {
         {/* Bottom */}
         <div className="border-t border-border-subtle mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-foreground-muted">
-            © 2026 Kensei. All rights reserved.
+            © 2026 Dip & Dash. All rights reserved.
           </p>
           <div className="flex gap-6">
             {["Privacy", "Terms", "Contact"].map((item) => (

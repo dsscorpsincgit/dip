@@ -146,7 +146,7 @@ const ExperiencePage = () => {
               <div className="max-w-4xl mx-auto text-center">
                 <h2 className="font-display text-4xl md:text-6xl font-bold mb-8">
                   This is{" "}
-                  <span className="text-gradient-gold">Kensei</span>
+                  <span className="text-gradient-gold">Dip & Dash</span>
                 </h2>
                 <p className="text-xl md:text-2xl text-foreground-secondary leading-relaxed">
                   Three experiences. One space.

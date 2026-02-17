@@ -159,7 +159,7 @@ const Index = () => {
                 <span className="text-gradient-gold">One destination.</span>
               </h2>
               <p className="text-lg md:text-xl text-foreground-secondary leading-relaxed">
-                Kensei brings together refined dining, next-generation gaming,
+                Dip & Dash brings together refined dining, next-generation gaming,
 and professional snooker in a single, seamless experience.
 Whether you’re here to dine, compete, or unwind —
 every moment is crafted for comfort, quality, and style.

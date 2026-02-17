@@ -23,7 +23,7 @@ const appFeatures = [
   {
     icon: Gift,
     title: "Rewards & Offers",
-    description: "Earn points and unlock exclusive Kensei benefits",
+    description: "Earn points and unlock exclusive Dip & Dash benefits",
   },
   {
     icon: Star,
@@ -60,12 +60,12 @@ const AppPage = () => {
                 Coming Soon
               </span>
               <h1 className="font-display text-5xl md:text-7xl font-bold mb-6">
-  Kensei{" "}
+  Dip & Dash{" "}
   <span className="text-gradient-primary">App</span>
 </h1>
 
 <p className="text-xl text-foreground-secondary max-w-lg mb-10 leading-relaxed">
-  Your gateway to the complete Kensei experience.
+  Your gateway to the complete Dip & Dash experience.
   Order food & beverages, book PS5 gaming and snooker sessions,
   and unlock exclusive rewards — all from one app.
 </p>
@@ -131,7 +131,7 @@ const AppPage = () => {
                       <div className="flex items-center justify-between mb-8">
                         <div>
                           <p className="text-xs text-foreground-muted">Welcome back</p>
-                          <h3 className="font-display font-semibold">Kensei</h3>
+                          <h3 className="font-display font-semibold">Dip & Dash</h3>
 <p className="text-xs text-foreground-muted">Food • Gaming • Snooker</p>
 
                         </div>
@@ -222,7 +222,7 @@ const AppPage = () => {
                 </p>
                 <div className="flex justify-center gap-4 flex-wrap">
                   <div className="px-6 py-3 rounded-xl bg-surface border border-border text-foreground-secondary">
-                    @kensei
+                    @dipanddash
                   </div>
                 </div>
               </div>
