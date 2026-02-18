@@ -103,20 +103,30 @@ export const Footer = () => {
         </div>
 
         {/* Bottom */}
-        <div className="border-t border-border-subtle mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-sm text-foreground-muted">
-            © 2026 Dip & Dash. All rights reserved.
-          </p>
-          <div className="flex gap-6">
-            {["Privacy", "Terms", "Contact"].map((item) => (
-              <a
-                key={item}
-                href="#"
-                className="text-sm text-foreground-muted hover:text-foreground transition-colors"
-              >
-                {item}
-              </a>
-            ))}
+        <div className="border-t border-border-subtle mt-12 pt-8">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-4 mb-4">
+            <div className="text-center md:text-left">
+              <p className="text-sm text-foreground-muted">
+                © 2026 Dip & Dash. All rights reserved.
+              </p>
+              <p className="text-xs text-foreground-muted mt-2">
+                Dip & Dash is a brand of <span className="font-medium">A S INTERNATIONAL DYMANIC ASSOCIATES PRIVATE LIMITED</span>
+              </p>
+              <p className="text-xs text-foreground-muted opacity-70">
+                Entity ID: 1101547700000092436
+              </p>
+            </div>
+            <div className="flex gap-6">
+              {["Privacy", "Terms", "Contact"].map((item) => (
+                <a
+                  key={item}
+                  href="#"
+                  className="text-sm text-foreground-muted hover:text-foreground transition-colors"
+                >
+                  {item}
+                </a>
+              ))}
+            </div>
           </div>
         </div>
       </div>
