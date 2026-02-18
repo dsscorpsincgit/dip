@@ -7,18 +7,18 @@ const footerLogoConfig = {
   "/": {
     logo: brandLogo,
     title: "Dip & Dash",
-    subtitle: "Food & Beverages",
+    subtitle: "A S INTERNATIONAL DYMANIC ASSOCIATES PRIVATE LIMITED",
     description: `
-Dip & Dash is a modern lifestyle destination combining premium food,next-gen gaming, and professional snooker.Designed for people who value quality experiences under one roof.
+Dip & Dash is a modern lifestyle destination combining premium food, next-gen gaming, and professional snooker. Designed for people who value quality experiences under one roof.
     `,
   },
 
   "/food": {
     logo: brandLogo,
     title: "Dip & Dash",
-    subtitle: "By Dip & Dash Group",
+    subtitle: "A S INTERNATIONAL DYMANIC ASSOCIATES PRIVATE LIMITED",
     description: `
-Dip & Dash is a contemporary food brand under the Dip & Dash Group,focused on bold flavors, fresh ingredients, and elevated casual dining.Every plate is crafted for quality, taste, and consistency.
+Dip & Dash is a contemporary food brand under A S INTERNATIONAL DYMANIC ASSOCIATES PRIVATE LIMITED, focused on bold flavors, fresh ingredients, and elevated casual dining. Every plate is crafted for quality, taste, and consistency.
     `,
   },
 
